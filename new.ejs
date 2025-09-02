@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Write New Chat</title>
+</head>
+<body style="font-family: Arial, sans-serif; background:#f9f9f9; text-align:center; padding:40px;">
+    
+    <h2 style="color:#333;">💬 Start a New Chat</h2>
+    <p style="color:#666;">Fill in the details below to send a message</p>
+    
+    <form method="POST" action="/chats" style="margin-top:20px;">
+        <input type="text" placeholder="Who are you?" name="from" 
+               style="padding:10px; width:60%; margin:10px 0; border-radius:8px; border:1px solid #ccc;">
+        <br>
+        <textarea name="msg" placeholder="Write your message here.." rows="6" cols="50"
+                  style="padding:10px; border-radius:8px; border:1px solid #ccc; font-size:14px;"></textarea>
+        <br>
+        <input type="text" placeholder="Add receiver" name="to"
+               style="padding:10px; width:60%; margin:10px 0; border-radius:8px; border:1px solid #ccc;">
+        <br>
+        <button style="background:#007BFF; color:white; padding:10px 20px; border:none; border-radius:6px; cursor:pointer;">
+            Create Chat
+        </button>
+    </form>
+
+    <p style="margin-top:15px;">
+        <a href="/chats" style="color:#007BFF; text-decoration:none;">⬅ Back to Chats</a>
+    </p>
+</body>
+</html>
